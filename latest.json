@@ -2,117 +2,25 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "model": "football-multiseason-v1",
-  "generatedAt": "2026-11-28T21:57:23.598Z",
+  "generatedAt": "2026-11-29T02:46:26.880Z",
   "snapshotIsImmutable": true,
   "disclaimer": "Research only. Odds are captured from ESPN and are not guaranteed executable. Game-winner Elo is not a validated profitable betting model.",
   "source": "ESPN event scoreboard and ESPN DraftKings pickcenter",
-  "backfillHistoryGames": 5474,
+  "backfillHistoryGames": 5499,
   "count": {
-    "allForecasts": 533,
-    "upcoming": 38,
-    "upcomingWithOdds": 35,
+    "allForecasts": 535,
+    "upcoming": 36,
+    "upcomingWithOdds": 34,
     "selected": 64,
-    "settledPaper": 58,
-    "paperWins": 21,
-    "paperUnits": -2.165,
-    "missingRatings": 4,
-    "quotesCaptured": 1,
-    "quoteFailures": 3,
-    "newRecords": 0
+    "settledPaper": 59,
+    "paperWins": 22,
+    "paperUnits": -1.025,
+    "missingRatings": 2,
+    "quotesCaptured": 3,
+    "quoteFailures": 2,
+    "newRecords": 2
   },
   "upcoming": [
-    {
-      "gameId": "401860926",
-      "league": "NCAAF",
-      "gameDate": "2026-11-28",
-      "kickoff": "2026-11-28T23:00Z",
-      "home": "Colorado State Rams",
-      "away": "Boise State Broncos",
-      "homeTeamId": "36",
-      "awayTeamId": "68",
-      "homeRating": 1265,
-      "awayRating": 1659,
-      "effectiveGames": 24.2,
-      "homeWin": 0.2209744890704884,
-      "capturedAt": "2026-11-22T15:47:02.955Z",
-      "quoteCapturedAt": "2026-11-22T21:24:17.735Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": 1000,
-      "awayPrice": -1800,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401860926"
-    },
-    {
-      "gameId": "401860929",
-      "league": "NCAAF",
-      "gameDate": "2026-11-28",
-      "kickoff": "2026-11-28T23:30Z",
-      "home": "Washington State Cougars",
-      "away": "San Diego State Aztecs",
-      "homeTeamId": "265",
-      "awayTeamId": "21",
-      "homeRating": 1399,
-      "awayRating": 1477,
-      "effectiveGames": 24.61,
-      "homeWin": 0.48735628099982026,
-      "capturedAt": "2026-11-22T15:47:02.955Z",
-      "quoteCapturedAt": "2026-11-22T21:24:17.735Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": 110,
-      "awayPrice": -130,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401860929"
-    },
-    {
-      "gameId": "401864548",
-      "league": "NCAAF",
-      "gameDate": "2026-11-28",
-      "kickoff": "2026-11-29T02:00Z",
-      "home": "UNLV Rebels",
-      "away": "Nevada Wolf Pack",
-      "homeTeamId": "2439",
-      "awayTeamId": "2440",
-      "homeRating": 1580,
-      "awayRating": 1344,
-      "effectiveGames": 22.2,
-      "homeWin": 0.760197213340445,
-      "capturedAt": "2026-11-14T17:28:22.185Z",
-      "quoteCapturedAt": "2026-11-22T21:24:17.735Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": -180,
-      "awayPrice": 150,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864548"
-    },
-    {
-      "gameId": "401860928",
-      "league": "NCAAF",
-      "gameDate": "2026-11-28",
-      "kickoff": "2026-11-29T02:30Z",
-      "home": "Utah State Aggies",
-      "away": "Texas State Bobcats",
-      "homeTeamId": "328",
-      "awayTeamId": "326",
-      "homeRating": 1385,
-      "awayRating": 1550,
-      "effectiveGames": 24.89,
-      "homeWin": 0.4049442932524896,
-      "capturedAt": "2026-11-22T15:47:02.955Z",
-      "quoteCapturedAt": "2026-11-22T21:24:17.735Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": 230,
-      "awayPrice": -285,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401860928"
-    },
     {
       "gameId": "401860927",
       "league": "NCAAF",
@@ -459,13 +367,37 @@
       "effectiveGames": 24.78,
       "homeWin": 0.5775787746479368,
       "capturedAt": "2026-11-22T00:47:31.055Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-29T02:46:26.880Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -550,
+      "awayPrice": 410,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869535"
+    },
+    {
+      "gameId": "401869546",
+      "league": "NCAAF",
+      "gameDate": "2026-12-04",
+      "kickoff": "2026-12-05T00:00Z",
+      "home": "Georgia Southern Eagles",
+      "away": "Louisiana Tech Bulldogs",
+      "homeTeamId": "290",
+      "awayTeamId": "2348",
+      "homeRating": 1540,
+      "awayRating": 1476,
+      "effectiveGames": 23.85,
+      "homeWin": 0.6210742206724293,
+      "capturedAt": "2026-11-29T02:46:26.880Z",
+      "quoteCapturedAt": "2026-11-29T02:46:26.880Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -155,
+      "awayPrice": 130,
+      "paperSelection": null,
+      "result": null,
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546"
     },
     {
       "gameId": "401869542",
@@ -600,6 +532,29 @@
       "paperSelection": null,
       "result": null,
       "source": "ESPN schedule, independently replayed multi-season Elo"
+    },
+    {
+      "gameId": "401869532",
+      "league": "NCAAF",
+      "gameDate": "2026-12-05",
+      "kickoff": "2026-12-06T01:00Z",
+      "home": "UTSA Roadrunners",
+      "away": "North Texas Mean Green",
+      "homeTeamId": "2636",
+      "awayTeamId": "249",
+      "homeRating": 1624,
+      "awayRating": 1589,
+      "effectiveGames": 25.76,
+      "homeWin": 0.5950184856235085,
+      "capturedAt": "2026-11-29T02:46:26.880Z",
+      "quoteCapturedAt": "2026-11-29T02:46:26.880Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -270,
+      "awayPrice": 220,
+      "paperSelection": null,
+      "result": null,
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869532"
     },
     {
       "gameId": "401873098",
@@ -14515,7 +14470,13 @@
       "homePrice": -50000,
       "awayPrice": 4000,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 63,
+        "awayScore": 0,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856760"
     },
@@ -14571,7 +14532,13 @@
         "stakeUnits": 1,
         "label": "RESEARCH PAPER SELECTION — not an official bet"
       },
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 10,
+        "awayScore": 45,
+        "correctWinner": true,
+        "paperUnits": 1.14
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858543"
     },
@@ -14698,7 +14665,13 @@
       "homePrice": -575,
       "awayPrice": 425,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 42,
+        "awayScore": 10,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856876"
     },
@@ -14750,7 +14723,13 @@
       "homePrice": -355,
       "awayPrice": 280,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 31,
+        "awayScore": 7,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858312"
     },
@@ -14829,7 +14808,13 @@
       "homePrice": 142,
       "awayPrice": -170,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 21,
+        "awayScore": 17,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856764"
     },
@@ -14881,7 +14866,13 @@
       "homePrice": -118,
       "awayPrice": -102,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 31,
+        "awayScore": 34,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856763"
     },
@@ -14950,7 +14941,13 @@
       "homePrice": -115,
       "awayPrice": -105,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 47,
+        "awayScore": 28,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856875"
     },
@@ -14973,7 +14970,13 @@
       "homePrice": -185,
       "awayPrice": 154,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 38,
+        "awayScore": 20,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856878"
     },
@@ -15048,7 +15051,13 @@
       "homePrice": 250,
       "awayPrice": -310,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 35,
+        "awayScore": 34,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858316"
     },
@@ -15071,7 +15080,13 @@
       "homePrice": -142,
       "awayPrice": 120,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 13,
+        "awayScore": 37,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858317"
     },
@@ -15123,7 +15138,13 @@
       "homePrice": 235,
       "awayPrice": -290,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 26,
+        "awayScore": 27,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858539"
     },
@@ -15146,7 +15167,13 @@
       "homePrice": 124,
       "awayPrice": -148,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 21,
+        "awayScore": 25,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858542"
     },
@@ -15227,7 +15254,13 @@
       "homePrice": -225,
       "awayPrice": 185,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 34,
+        "awayScore": 24,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401862839"
     },
@@ -15250,7 +15283,13 @@
       "homePrice": 210,
       "awayPrice": -258,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 17,
+        "awayScore": 35,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401862841"
     },
@@ -15302,7 +15341,13 @@
       "homePrice": -175,
       "awayPrice": 145,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 23,
+        "awayScore": 8,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401862843"
     },
@@ -15325,7 +15370,13 @@
       "homePrice": -175,
       "awayPrice": 145,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 31,
+        "awayScore": 24,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864550"
     },
@@ -15348,7 +15399,13 @@
       "homePrice": -800,
       "awayPrice": 550,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 66,
+        "awayScore": 10,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869947"
     },
@@ -15400,7 +15457,13 @@
       "homePrice": 180,
       "awayPrice": -218,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 38,
+        "awayScore": 40,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869959"
     },
@@ -15549,7 +15612,13 @@
       "homePrice": -118,
       "awayPrice": -102,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 13,
+        "awayScore": 16,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401866475"
     },
@@ -15601,7 +15670,13 @@
       "homePrice": 425,
       "awayPrice": -575,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 29,
+        "awayScore": 52,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401871063"
     },
@@ -15624,7 +15699,13 @@
       "homePrice": -470,
       "awayPrice": 360,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 28,
+        "awayScore": 16,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401871082"
     },
@@ -15647,7 +15728,13 @@
       "homePrice": -155,
       "awayPrice": 130,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 49,
+        "awayScore": 35,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401871083"
     },
@@ -15670,7 +15757,13 @@
       "homePrice": -166,
       "awayPrice": 140,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 21,
+        "awayScore": 7,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869939"
     },
@@ -15693,7 +15786,13 @@
       "homePrice": -122,
       "awayPrice": 102,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 14,
+        "awayScore": 28,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401871062"
     },
@@ -15716,7 +15815,13 @@
       "homePrice": 1000,
       "awayPrice": -1800,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-29T02:46:26.880Z",
+        "homeScore": 28,
+        "awayScore": 49,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401860926"
     },
@@ -16135,13 +16240,37 @@
       "effectiveGames": 24.78,
       "homeWin": 0.5775787746479368,
       "capturedAt": "2026-11-22T00:47:31.055Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-29T02:46:26.880Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -550,
+      "awayPrice": 410,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869535"
+    },
+    {
+      "gameId": "401869546",
+      "league": "NCAAF",
+      "gameDate": "2026-12-04",
+      "kickoff": "2026-12-05T00:00Z",
+      "home": "Georgia Southern Eagles",
+      "away": "Louisiana Tech Bulldogs",
+      "homeTeamId": "290",
+      "awayTeamId": "2348",
+      "homeRating": 1540,
+      "awayRating": 1476,
+      "effectiveGames": 23.85,
+      "homeWin": 0.6210742206724293,
+      "capturedAt": "2026-11-29T02:46:26.880Z",
+      "quoteCapturedAt": "2026-11-29T02:46:26.880Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -155,
+      "awayPrice": 130,
+      "paperSelection": null,
+      "result": null,
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546"
     },
     {
       "gameId": "401869542",
@@ -16276,6 +16405,29 @@
       "paperSelection": null,
       "result": null,
       "source": "ESPN schedule, independently replayed multi-season Elo"
+    },
+    {
+      "gameId": "401869532",
+      "league": "NCAAF",
+      "gameDate": "2026-12-05",
+      "kickoff": "2026-12-06T01:00Z",
+      "home": "UTSA Roadrunners",
+      "away": "North Texas Mean Green",
+      "homeTeamId": "2636",
+      "awayTeamId": "249",
+      "homeRating": 1624,
+      "awayRating": 1589,
+      "effectiveGames": 25.76,
+      "homeWin": 0.5950184856235085,
+      "capturedAt": "2026-11-29T02:46:26.880Z",
+      "quoteCapturedAt": "2026-11-29T02:46:26.880Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -270,
+      "awayPrice": 220,
+      "paperSelection": null,
+      "result": null,
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869532"
     },
     {
       "gameId": "401873098",
