@@ -2,117 +2,25 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "model": "football-multiseason-v1",
-  "generatedAt": "2026-11-29T19:42:04.359Z",
+  "generatedAt": "2026-11-30T01:42:13.758Z",
   "snapshotIsImmutable": true,
   "disclaimer": "Research only. Odds are captured from ESPN and are not guaranteed executable. Game-winner Elo is not a validated profitable betting model.",
   "source": "ESPN event scoreboard and ESPN DraftKings pickcenter",
-  "backfillHistoryGames": 5512,
+  "backfillHistoryGames": 5521,
   "count": {
     "allForecasts": 537,
-    "upcoming": 30,
+    "upcoming": 26,
     "upcomingWithOdds": 26,
     "selected": 64,
-    "settledPaper": 60,
+    "settledPaper": 61,
     "paperWins": 23,
-    "paperUnits": 2.275,
+    "paperUnits": 1.275,
     "missingRatings": 0,
-    "quotesCaptured": 0,
-    "quoteFailures": 4,
-    "newRecords": 1
+    "quotesCaptured": 4,
+    "quoteFailures": 0,
+    "newRecords": 0
   },
   "upcoming": [
-    {
-      "gameId": "401873093",
-      "league": "NFL",
-      "gameDate": "2026-11-29",
-      "kickoff": "2026-11-29T21:05Z",
-      "home": "Los Angeles Chargers",
-      "away": "New England Patriots",
-      "homeTeamId": "24",
-      "awayTeamId": "17",
-      "homeRating": 1444,
-      "awayRating": 1563,
-      "effectiveGames": 49,
-      "homeWin": 0.4259928336711755,
-      "capturedAt": "2026-11-19T07:14:37.145Z",
-      "quoteCapturedAt": "2026-11-19T07:14:37.145Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": -218,
-      "awayPrice": 180,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093"
-    },
-    {
-      "gameId": "401873092",
-      "league": "NFL",
-      "gameDate": "2026-11-29",
-      "kickoff": "2026-11-29T21:25Z",
-      "home": "Arizona Cardinals",
-      "away": "Washington Commanders",
-      "homeTeamId": "22",
-      "awayTeamId": "28",
-      "homeRating": 1292,
-      "awayRating": 1424,
-      "effectiveGames": 47.15,
-      "homeWin": 0.41265037107380026,
-      "capturedAt": "2026-11-19T07:14:37.145Z",
-      "quoteCapturedAt": "2026-11-19T07:14:37.145Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": 230,
-      "awayPrice": -285,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092"
-    },
-    {
-      "gameId": "401873091",
-      "league": "NFL",
-      "gameDate": "2026-11-29",
-      "kickoff": "2026-11-29T21:25Z",
-      "home": "San Francisco 49ers",
-      "away": "Seattle Seahawks",
-      "homeTeamId": "25",
-      "awayTeamId": "26",
-      "homeRating": 1693,
-      "awayRating": 1695,
-      "effectiveGames": 50.96,
-      "homeWin": 0.5477736670931955,
-      "capturedAt": "2026-11-19T07:14:37.145Z",
-      "quoteCapturedAt": "2026-11-19T07:14:37.145Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": -142,
-      "awayPrice": 120,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091"
-    },
-    {
-      "gameId": "401873086",
-      "league": "NFL",
-      "gameDate": "2026-11-29",
-      "kickoff": "2026-11-30T01:20Z",
-      "home": "Cleveland Browns",
-      "away": "Las Vegas Raiders",
-      "homeTeamId": "5",
-      "awayTeamId": "13",
-      "homeRating": 1409,
-      "awayRating": 1344,
-      "effectiveGames": 47.15,
-      "homeWin": 0.6159132415522868,
-      "capturedAt": "2026-11-19T07:14:37.145Z",
-      "quoteCapturedAt": "2026-11-19T07:14:37.145Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": -198,
-      "awayPrice": 164,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873086"
-    },
     {
       "gameId": "401873094",
       "league": "NFL",
@@ -275,13 +183,14 @@
       "effectiveGames": 7,
       "homeWin": 0.563190652972441,
       "capturedAt": "2026-11-29T19:42:04.359Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -270,
+      "awayPrice": 220,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049"
     },
     {
       "gameId": "401858318",
@@ -353,13 +262,14 @@
       "effectiveGames": 26.01,
       "homeWin": 0.5623152902899148,
       "capturedAt": "2026-11-28T14:44:47.159Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -340,
+      "awayPrice": 270,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869545"
     },
     {
       "gameId": "401869532",
@@ -398,13 +308,14 @@
       "effectiveGames": 25.31,
       "homeWin": 0.2565867566789949,
       "capturedAt": "2026-11-29T11:14:37.673Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 425,
+      "awayPrice": -575,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869534"
     },
     {
       "gameId": "401873098",
@@ -729,13 +640,14 @@
       "effectiveGames": 22.82,
       "homeWin": 0.46821576514411245,
       "capturedAt": "2026-11-28T14:44:47.159Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -115,
+      "awayPrice": -105,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401862844"
     }
   ],
   "records": [
@@ -15897,7 +15809,13 @@
         "stakeUnits": 1,
         "label": "RESEARCH PAPER SELECTION — not an official bet"
       },
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 19,
+        "awayScore": 9,
+        "correctWinner": true,
+        "paperUnits": -1
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087"
     },
@@ -15920,7 +15838,13 @@
       "homePrice": 170,
       "awayPrice": -205,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 30,
+        "awayScore": 34,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088"
     },
@@ -15943,7 +15867,13 @@
       "homePrice": 140,
       "awayPrice": -166,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 12,
+        "awayScore": 23,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089"
     },
@@ -15966,7 +15896,13 @@
       "homePrice": -345,
       "awayPrice": 275,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 28,
+        "awayScore": 14,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873084"
     },
@@ -15989,7 +15925,13 @@
       "homePrice": -1200,
       "awayPrice": 750,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 37,
+        "awayScore": 20,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090"
     },
@@ -16012,7 +15954,13 @@
       "homePrice": -250,
       "awayPrice": 205,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 26,
+        "awayScore": 23,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085"
     },
@@ -16035,7 +15983,13 @@
       "homePrice": -218,
       "awayPrice": 180,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 10,
+        "awayScore": 35,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093"
     },
@@ -16058,7 +16012,13 @@
       "homePrice": 230,
       "awayPrice": -285,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 17,
+        "awayScore": 27,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092"
     },
@@ -16081,7 +16041,13 @@
       "homePrice": -142,
       "awayPrice": 120,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-11-30T01:42:13.758Z",
+        "homeScore": 20,
+        "awayScore": 17,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091"
     },
@@ -16270,13 +16236,14 @@
       "effectiveGames": 7,
       "homeWin": 0.563190652972441,
       "capturedAt": "2026-11-29T19:42:04.359Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -270,
+      "awayPrice": 220,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049"
     },
     {
       "gameId": "401858318",
@@ -16348,13 +16315,14 @@
       "effectiveGames": 26.01,
       "homeWin": 0.5623152902899148,
       "capturedAt": "2026-11-28T14:44:47.159Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -340,
+      "awayPrice": 270,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869545"
     },
     {
       "gameId": "401869532",
@@ -16393,13 +16361,14 @@
       "effectiveGames": 25.31,
       "homeWin": 0.2565867566789949,
       "capturedAt": "2026-11-29T11:14:37.673Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 425,
+      "awayPrice": -575,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869534"
     },
     {
       "gameId": "401873098",
@@ -16724,13 +16693,14 @@
       "effectiveGames": 22.82,
       "homeWin": 0.46821576514411245,
       "capturedAt": "2026-11-28T14:44:47.159Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-11-30T01:42:13.758Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -115,
+      "awayPrice": -105,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401862844"
     }
   ]
 }
