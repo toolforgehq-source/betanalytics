@@ -2,7 +2,7 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "model": "football-multiseason-v1",
-  "generatedAt": "2026-12-04T07:50:10.572Z",
+  "generatedAt": "2026-12-04T20:42:43.618Z",
   "snapshotIsImmutable": true,
   "disclaimer": "Research only. Odds are captured from ESPN and are not guaranteed executable. Game-winner Elo is not a validated profitable betting model.",
   "source": "ESPN event scoreboard and ESPN DraftKings pickcenter",
@@ -10,14 +10,14 @@
   "count": {
     "allForecasts": 552,
     "upcoming": 39,
-    "upcomingWithOdds": 24,
-    "selected": 64,
+    "upcomingWithOdds": 38,
+    "selected": 66,
     "settledPaper": 61,
     "paperWins": 23,
     "paperUnits": 1.275,
     "missingRatings": 0,
-    "quotesCaptured": 0,
-    "quoteFailures": 15,
+    "quotesCaptured": 14,
+    "quoteFailures": 1,
     "newRecords": 0
   },
   "upcoming": [
@@ -594,13 +594,14 @@
       "effectiveGames": 48.2,
       "homeWin": 0.540274437781796,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 230,
+      "awayPrice": -281,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109"
     },
     {
       "gameId": "401862844",
@@ -639,13 +640,14 @@
       "effectiveGames": 47.97,
       "homeWin": 0.450419782376966,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -108,
+      "awayPrice": -110,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873119"
     },
     {
       "gameId": "401873110",
@@ -661,13 +663,14 @@
       "effectiveGames": 46.15,
       "homeWin": 0.4915740250295846,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -115,
+      "awayPrice": -102,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873110"
     },
     {
       "gameId": "401873117",
@@ -683,13 +686,14 @@
       "effectiveGames": 47.15,
       "homeWin": 0.8601576746543116,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -820,
+      "awayPrice": 569,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873117"
     },
     {
       "gameId": "401873111",
@@ -705,13 +709,14 @@
       "effectiveGames": 48.07,
       "homeWin": 0.3078305393647865,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 790,
+      "awayPrice": -1280,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873111"
     },
     {
       "gameId": "401873112",
@@ -727,13 +732,14 @@
       "effectiveGames": 47.15,
       "homeWin": 0.2878021581683433,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 148,
+      "awayPrice": -176,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873112"
     },
     {
       "gameId": "401873114",
@@ -749,13 +755,14 @@
       "effectiveGames": 47.15,
       "homeWin": 0.7429560986017065,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -185,
+      "awayPrice": 155,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873114"
     },
     {
       "gameId": "401873113",
@@ -771,13 +778,14 @@
       "effectiveGames": 49.07,
       "homeWin": 0.4276944230038501,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 116,
+      "awayPrice": -137,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873113"
     },
     {
       "gameId": "401873115",
@@ -793,13 +801,14 @@
       "effectiveGames": 46.95,
       "homeWin": 0.6764615246001715,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -294,
+      "awayPrice": 240,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873115"
     },
     {
       "gameId": "401873116",
@@ -815,13 +824,14 @@
       "effectiveGames": 49.22,
       "homeWin": 0.7182272986443613,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -128,
+      "awayPrice": 109,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873116"
     },
     {
       "gameId": "401873118",
@@ -837,13 +847,24 @@
       "effectiveGames": 47.15,
       "homeWin": 0.5223328751722438,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
-      "paperSelection": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -164,
+      "awayPrice": 138,
+      "paperSelection": {
+        "side": "away",
+        "team": "Los Angeles Chargers",
+        "price": 138,
+        "probability": 0.4777,
+        "edgePct": 5.75,
+        "expectedReturn": 0.1368,
+        "selectedAt": "2026-12-04T20:42:43.618Z",
+        "stakeUnits": 1,
+        "label": "RESEARCH PAPER SELECTION — not an official bet"
+      },
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873118"
     },
     {
       "gameId": "401873120",
@@ -881,13 +902,14 @@
       "effectiveGames": 47.97,
       "homeWin": 0.7508312377992339,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -322,
+      "awayPrice": 260,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873121"
     },
     {
       "gameId": "401873122",
@@ -903,13 +925,24 @@
       "effectiveGames": 48.61,
       "homeWin": 0.35210683755051747,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
-      "paperSelection": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 128,
+      "awayPrice": -152,
+      "paperSelection": {
+        "side": "away",
+        "team": "Buffalo Bills",
+        "price": -152,
+        "probability": 0.6479,
+        "edgePct": 4.47,
+        "expectedReturn": 0.0741,
+        "selectedAt": "2026-12-04T20:42:43.618Z",
+        "stakeUnits": 1,
+        "label": "RESEARCH PAPER SELECTION — not an official bet"
+      },
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873122"
     },
     {
       "gameId": "401873123",
@@ -925,13 +958,14 @@
       "effectiveGames": 48.77,
       "homeWin": 0.5874592145806051,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -323,
+      "awayPrice": 261,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873123"
     }
   ],
   "records": [
@@ -16995,13 +17029,14 @@
       "effectiveGames": 48.2,
       "homeWin": 0.540274437781796,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 230,
+      "awayPrice": -281,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109"
     },
     {
       "gameId": "401862844",
@@ -17040,13 +17075,14 @@
       "effectiveGames": 47.97,
       "homeWin": 0.450419782376966,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -108,
+      "awayPrice": -110,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873119"
     },
     {
       "gameId": "401873110",
@@ -17062,13 +17098,14 @@
       "effectiveGames": 46.15,
       "homeWin": 0.4915740250295846,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -115,
+      "awayPrice": -102,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873110"
     },
     {
       "gameId": "401873117",
@@ -17084,13 +17121,14 @@
       "effectiveGames": 47.15,
       "homeWin": 0.8601576746543116,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -820,
+      "awayPrice": 569,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873117"
     },
     {
       "gameId": "401873111",
@@ -17106,13 +17144,14 @@
       "effectiveGames": 48.07,
       "homeWin": 0.3078305393647865,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 790,
+      "awayPrice": -1280,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873111"
     },
     {
       "gameId": "401873112",
@@ -17128,13 +17167,14 @@
       "effectiveGames": 47.15,
       "homeWin": 0.2878021581683433,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 148,
+      "awayPrice": -176,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873112"
     },
     {
       "gameId": "401873114",
@@ -17150,13 +17190,14 @@
       "effectiveGames": 47.15,
       "homeWin": 0.7429560986017065,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -185,
+      "awayPrice": 155,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873114"
     },
     {
       "gameId": "401873113",
@@ -17172,13 +17213,14 @@
       "effectiveGames": 49.07,
       "homeWin": 0.4276944230038501,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 116,
+      "awayPrice": -137,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873113"
     },
     {
       "gameId": "401873115",
@@ -17194,13 +17236,14 @@
       "effectiveGames": 46.95,
       "homeWin": 0.6764615246001715,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -294,
+      "awayPrice": 240,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873115"
     },
     {
       "gameId": "401873116",
@@ -17216,13 +17259,14 @@
       "effectiveGames": 49.22,
       "homeWin": 0.7182272986443613,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -128,
+      "awayPrice": 109,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873116"
     },
     {
       "gameId": "401873118",
@@ -17238,13 +17282,24 @@
       "effectiveGames": 47.15,
       "homeWin": 0.5223328751722438,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
-      "paperSelection": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -164,
+      "awayPrice": 138,
+      "paperSelection": {
+        "side": "away",
+        "team": "Los Angeles Chargers",
+        "price": 138,
+        "probability": 0.4777,
+        "edgePct": 5.75,
+        "expectedReturn": 0.1368,
+        "selectedAt": "2026-12-04T20:42:43.618Z",
+        "stakeUnits": 1,
+        "label": "RESEARCH PAPER SELECTION — not an official bet"
+      },
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873118"
     },
     {
       "gameId": "401873120",
@@ -17282,13 +17337,14 @@
       "effectiveGames": 47.97,
       "homeWin": 0.7508312377992339,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -322,
+      "awayPrice": 260,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873121"
     },
     {
       "gameId": "401873122",
@@ -17304,13 +17360,24 @@
       "effectiveGames": 48.61,
       "homeWin": 0.35210683755051747,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
-      "paperSelection": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": 128,
+      "awayPrice": -152,
+      "paperSelection": {
+        "side": "away",
+        "team": "Buffalo Bills",
+        "price": -152,
+        "probability": 0.6479,
+        "edgePct": 4.47,
+        "expectedReturn": 0.0741,
+        "selectedAt": "2026-12-04T20:42:43.618Z",
+        "stakeUnits": 1,
+        "label": "RESEARCH PAPER SELECTION — not an official bet"
+      },
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873122"
     },
     {
       "gameId": "401873123",
@@ -17326,13 +17393,14 @@
       "effectiveGames": 48.77,
       "homeWin": 0.5874592145806051,
       "capturedAt": "2026-12-03T07:00:56.084Z",
-      "quoteCapturedAt": null,
-      "bookmaker": null,
-      "homePrice": null,
-      "awayPrice": null,
+      "quoteCapturedAt": "2026-12-04T20:42:43.618Z",
+      "bookmaker": "DraftKings (via ESPN)",
+      "homePrice": -323,
+      "awayPrice": 261,
       "paperSelection": null,
       "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo"
+      "source": "ESPN schedule, independently replayed multi-season Elo",
+      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873123"
     }
   ]
 }
