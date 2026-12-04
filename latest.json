@@ -2,15 +2,15 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "model": "football-multiseason-v1",
-  "generatedAt": "2026-12-03T07:00:56.084Z",
+  "generatedAt": "2026-12-04T07:50:10.572Z",
   "snapshotIsImmutable": true,
   "disclaimer": "Research only. Odds are captured from ESPN and are not guaranteed executable. Game-winner Elo is not a validated profitable betting model.",
   "source": "ESPN event scoreboard and ESPN DraftKings pickcenter",
-  "backfillHistoryGames": 5509,
+  "backfillHistoryGames": 5510,
   "count": {
     "allForecasts": 552,
-    "upcoming": 40,
-    "upcomingWithOdds": 25,
+    "upcoming": 39,
+    "upcomingWithOdds": 24,
     "selected": 64,
     "settledPaper": 61,
     "paperWins": 23,
@@ -18,32 +18,9 @@
     "missingRatings": 0,
     "quotesCaptured": 0,
     "quoteFailures": 15,
-    "newRecords": 15
+    "newRecords": 0
   },
   "upcoming": [
-    {
-      "gameId": "401873096",
-      "league": "NFL",
-      "gameDate": "2026-12-03",
-      "kickoff": "2026-12-04T01:15Z",
-      "home": "Los Angeles Rams",
-      "away": "Kansas City Chiefs",
-      "homeTeamId": "14",
-      "awayTeamId": "12",
-      "homeRating": 1632,
-      "awayRating": 1629,
-      "effectiveGames": 51.34,
-      "homeWin": 0.5529944409430767,
-      "capturedAt": "2026-11-26T08:05:37.283Z",
-      "quoteCapturedAt": "2026-11-26T08:05:37.283Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": -110,
-      "awayPrice": -108,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873096"
-    },
     {
       "gameId": "401869535",
       "league": "NCAAF",
@@ -16435,7 +16412,13 @@
       "homePrice": -110,
       "awayPrice": -108,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-12-04T07:50:10.572Z",
+        "homeScore": 10,
+        "awayScore": 17,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873096"
     },
