@@ -2,11 +2,11 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "model": "football-multiseason-v1",
-  "generatedAt": "2026-12-07T02:56:47.658Z",
+  "generatedAt": "2026-12-07T07:54:42.663Z",
   "snapshotIsImmutable": true,
   "disclaimer": "Research only. Odds are captured from ESPN and are not guaranteed executable. Game-winner Elo is not a validated profitable betting model.",
   "source": "ESPN event scoreboard and ESPN DraftKings pickcenter",
-  "backfillHistoryGames": 5461,
+  "backfillHistoryGames": 5462,
   "count": {
     "allForecasts": 552,
     "upcoming": 17,
@@ -16,7 +16,7 @@
     "paperWins": 23,
     "paperUnits": -1.725,
     "missingRatings": 0,
-    "quotesCaptured": 1,
+    "quotesCaptured": 0,
     "quoteFailures": 0,
     "newRecords": 0
   },
@@ -16579,7 +16579,13 @@
       "homePrice": 182,
       "awayPrice": -219,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-12-07T07:54:42.663Z",
+        "homeScore": 13,
+        "awayScore": 10,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873107"
     },
