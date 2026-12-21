@@ -2,15 +2,15 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "model": "football-multiseason-v1",
-  "generatedAt": "2026-12-20T22:00:50.587Z",
+  "generatedAt": "2026-12-21T01:42:50.709Z",
   "snapshotIsImmutable": true,
   "disclaimer": "Research only. Odds are captured from ESPN and are not guaranteed executable. Game-winner Elo is not a validated profitable betting model.",
   "source": "ESPN event scoreboard and ESPN DraftKings pickcenter",
-  "backfillHistoryGames": 5392,
+  "backfillHistoryGames": 5395,
   "count": {
     "allForecasts": 584,
-    "upcoming": 18,
-    "upcomingWithOdds": 18,
+    "upcoming": 17,
+    "upcomingWithOdds": 17,
     "selected": 72,
     "settledPaper": 67,
     "paperWins": 26,
@@ -21,39 +21,6 @@
     "newRecords": 0
   },
   "upcoming": [
-    {
-      "gameId": "401873138",
-      "league": "NFL",
-      "gameDate": "2026-12-20",
-      "kickoff": "2026-12-21T01:20Z",
-      "home": "Minnesota Vikings",
-      "away": "Detroit Lions",
-      "homeTeamId": "16",
-      "awayTeamId": "8",
-      "homeRating": 1678,
-      "awayRating": 1585,
-      "effectiveGames": 48.2,
-      "homeWin": 0.6437829679994164,
-      "capturedAt": "2026-12-10T14:19:11.324Z",
-      "quoteCapturedAt": "2026-12-10T14:19:11.324Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": -142,
-      "awayPrice": 120,
-      "paperSelection": {
-        "side": "home",
-        "team": "Minnesota Vikings",
-        "price": -142,
-        "probability": 0.6438,
-        "edgePct": 5.7,
-        "expectedReturn": 0.0972,
-        "selectedAt": "2026-12-10T14:19:11.324Z",
-        "stakeUnits": 1,
-        "label": "RESEARCH PAPER SELECTION — not an official bet"
-      },
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873138"
-    },
     {
       "gameId": "401873139",
       "league": "NFL",
@@ -17503,7 +17470,13 @@
       "homePrice": 149,
       "awayPrice": -177,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-12-21T01:42:50.709Z",
+        "homeScore": 14,
+        "awayScore": 35,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873135"
     },
@@ -17526,7 +17499,13 @@
       "homePrice": 177,
       "awayPrice": -212,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-12-21T01:42:50.709Z",
+        "homeScore": 30,
+        "awayScore": 31,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873137"
     },
@@ -17549,7 +17528,13 @@
       "homePrice": -260,
       "awayPrice": 214,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-12-21T01:42:50.709Z",
+        "homeScore": 30,
+        "awayScore": 23,
+        "correctWinner": true,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873136"
     },
