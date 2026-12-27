@@ -2,15 +2,15 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "model": "football-multiseason-v1",
-  "generatedAt": "2026-12-27T00:15:02.196Z",
+  "generatedAt": "2026-12-27T06:44:54.392Z",
   "snapshotIsImmutable": true,
   "disclaimer": "Research only. Odds are captured from ESPN and are not guaranteed executable. Game-winner Elo is not a validated profitable betting model.",
   "source": "ESPN event scoreboard and ESPN DraftKings pickcenter",
-  "backfillHistoryGames": 5387,
+  "backfillHistoryGames": 5389,
   "count": {
     "allForecasts": 600,
-    "upcoming": 27,
-    "upcomingWithOdds": 27,
+    "upcoming": 26,
+    "upcomingWithOdds": 26,
     "selected": 74,
     "settledPaper": 69,
     "paperWins": 26,
@@ -21,29 +21,6 @@
     "newRecords": 0
   },
   "upcoming": [
-    {
-      "gameId": "401873147",
-      "league": "NFL",
-      "gameDate": "2026-12-26",
-      "kickoff": "2026-12-27T01:00Z",
-      "home": "Minnesota Vikings",
-      "away": "Washington Commanders",
-      "homeTeamId": "16",
-      "awayTeamId": "28",
-      "homeRating": 1680,
-      "awayRating": 1412,
-      "effectiveGames": 48.2,
-      "homeWin": 0.7893657600548195,
-      "capturedAt": "2026-12-17T05:41:10.072Z",
-      "quoteCapturedAt": "2026-12-17T05:41:10.072Z",
-      "bookmaker": "DraftKings (via ESPN)",
-      "homePrice": -296,
-      "awayPrice": 241,
-      "paperSelection": null,
-      "result": null,
-      "source": "ESPN schedule, independently replayed multi-season Elo",
-      "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147"
-    },
     {
       "gameId": "401873146",
       "league": "NFL",
@@ -17991,7 +17968,13 @@
       "homePrice": 368,
       "awayPrice": -476,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-12-27T06:44:54.392Z",
+        "homeScore": 23,
+        "awayScore": 41,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145"
     },
@@ -18014,7 +17997,13 @@
       "homePrice": -296,
       "awayPrice": 241,
       "paperSelection": null,
-      "result": null,
+      "result": {
+        "finalizedAt": "2026-12-27T06:44:54.392Z",
+        "homeScore": 10,
+        "awayScore": 17,
+        "correctWinner": false,
+        "paperUnits": null
+      },
       "source": "ESPN schedule, independently replayed multi-season Elo",
       "quoteSource": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147"
     },
